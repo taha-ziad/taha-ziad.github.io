@@ -2,35 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://taha.quest/resume.html</loc>
-    <lastmod>2026-07-22T00:00:54.253Z</lastmod>
+    <lastmod>2026-12-02T21:37:05.490Z</lastmod>
   </url>
   <url>
     <loc>https://taha.quest/index.html</loc>
-    <lastmod>2026-07-21T23:54:17.045Z</lastmod>
-  </url>
-  <url>
-    <loc>https://taha.quest/csprosjoes.html</loc>
-    <lastmod>2026-07-15T18:05:36.027Z</lastmod>
-  </url>
-  <url>
-    <loc>https://taha.quest/cs-economy-unsupervised.html</loc>
-    <lastmod>2026-07-09T18:12:14.351Z</lastmod>
-  </url>
-  <url>
-    <loc>https://taha.quest/cs-coordination.html</loc>
-    <lastmod>2026-07-09T18:12:14.342Z</lastmod>
-  </url>
-  <url>
-    <loc>https://taha.quest/cs-economy-supervised.html</loc>
-    <lastmod>2026-07-09T18:12:14.345Z</lastmod>
+    <lastmod>2026-12-02T21:50:13.411Z</lastmod>
   </url>
   <url>
     <loc>https://taha.quest/cs-economy.html</loc>
     <lastmod>2026-07-15T18:00:54.731Z</lastmod>
   </url>
   <url>
-    <loc>https://taha.quest/hearthstone-balance.html</loc>
-    <lastmod>2026-07-09T18:12:14.353Z</lastmod>
+    <loc>https://taha.quest/cs-economy-supervised.html</loc>
+    <lastmod>2026-07-09T18:12:14.345Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taha.quest/cs-coordination.html</loc>
+    <lastmod>2026-07-09T18:12:14.342Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taha.quest/cs-economy-unsupervised.html</loc>
+    <lastmod>2026-07-09T18:12:14.351Z</lastmod>
+  </url>
+  <url>
+    <loc>https://taha.quest/csprosjoes.html</loc>
+    <lastmod>2026-07-15T18:05:36.027Z</lastmod>
   </url>
   <url>
     <loc>https://taha.quest/photography.html</loc>

@@ -2,20 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>resume – Welcome!</title>
+<title>resume – Taha Ziad</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -36,14 +39,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-f19d691e7b0cb2d3f6a97e9b38c31aa7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7592df777e812caff92b9c57ee3a493f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -76,19 +80,18 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
-    <span class="navbar-title">Welcome!</span>
+    <span class="navbar-title">Taha Ziad</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -101,26 +104,42 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link active" href="./resume.html" aria-current="page"> 
 <span class="menu-text">Resume</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./hearthstone-balance.html"> 
-<span class="menu-text">Hearthstone Balance</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-projects" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Projects</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-projects">    
+        <li>
+    <a class="dropdown-item" href="./cs-economy.html">
+ <span class="dropdown-text">Emergent Gameplay in CS2</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./csprosjoes.html"> 
-<span class="menu-text">CS Bros vs Pros</span></a>
+        <li>
+    <a class="dropdown-item" href="./csprosjoes.html">
+ <span class="dropdown-text">CS2 Bros vs Pros</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./cs-economy.html"> 
-<span class="menu-text">Finding Emergent Gameplay in CS</span></a>
-  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="./photography.html"> 
-<span class="menu-text">Film Photography</span></a>
+<span class="menu-text">Photography</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/tahaz"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:taha.ziad.business@gmail.com"> <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+<span class="menu-text"></span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -129,19 +148,20 @@ ul.task-list li input[type="checkbox"] {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
   <li><a href="#work-experience" id="toc-work-experience" class="nav-link active" data-scroll-target="#work-experience">Work Experience</a>
   <ul class="collapse">
   <li><a href="#interactive-brokers" id="toc-interactive-brokers" class="nav-link" data-scroll-target="#interactive-brokers">Interactive Brokers</a></li>
-  <li><a href="#housing-information-technology-office" id="toc-housing-information-technology-office" class="nav-link" data-scroll-target="#housing-information-technology-office">Housing Information Technology Office</a></li>
+  <li><a href="#university-of-michigan-housing-information-technology-office" id="toc-university-of-michigan-housing-information-technology-office" class="nav-link" data-scroll-target="#university-of-michigan-housing-information-technology-office">University of Michigan Housing Information Technology Office</a></li>
   </ul></li>
   <li><a href="#machine-learning-projects" id="toc-machine-learning-projects" class="nav-link" data-scroll-target="#machine-learning-projects">Machine Learning Projects</a>
   <ul class="collapse">
-  <li><a href="#quantitative-algorithm" id="toc-quantitative-algorithm" class="nav-link" data-scroll-target="#quantitative-algorithm">Quantitative Algorithm</a></li>
-  <li><a href="#predictive-placement-model" id="toc-predictive-placement-model" class="nav-link" data-scroll-target="#predictive-placement-model">Predictive Placement Model</a></li>
+  <li><a href="#counter-strike-2-pro-replay-pipeline-strategy-clustering" id="toc-counter-strike-2-pro-replay-pipeline-strategy-clustering" class="nav-link" data-scroll-target="#counter-strike-2-pro-replay-pipeline-strategy-clustering">Counter-Strike 2 Pro Replay Pipeline &amp; Strategy Clustering</a></li>
+  <li><a href="#real-time-match-outcome-predictor-deadlock-telemetry-umich-mads-capstone-in-progress" id="toc-real-time-match-outcome-predictor-deadlock-telemetry-umich-mads-capstone-in-progress" class="nav-link" data-scroll-target="#real-time-match-outcome-predictor-deadlock-telemetry-umich-mads-capstone-in-progress">Real-Time Match Outcome Predictor (Deadlock Telemetry) — <em>UMich MADS Capstone (In Progress)</em></a></li>
+  <li><a href="#competitive-race-ranking-pipeline" id="toc-competitive-race-ranking-pipeline" class="nav-link" data-scroll-target="#competitive-race-ranking-pipeline">Competitive Race-Ranking Pipeline</a></li>
   </ul></li>
   <li><a href="#education" id="toc-education" class="nav-link" data-scroll-target="#education">Education</a></li>
   <li><a href="#skills-technologies" id="toc-skills-technologies" class="nav-link" data-scroll-target="#skills-technologies">Skills &amp; Technologies</a></li>
@@ -149,11 +169,11 @@ ul.task-list li input[type="checkbox"] {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Taha Ziad</h1>
+<h1 class="title">Resume</h1>
 </div>
 
 
@@ -170,65 +190,71 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Chicago, IL | (734) 660-5563 | <a href="mailto:taha.ziad.business@gmail.com">taha.ziad.business@gmail.com</a></p>
-<p><em>Senior Data Analyst with a proven track record of building scalable analytics solutions, automating data pipelines, and validating machine learning models. Expertise in leveraging modern data processing libraries like Polars and Python, developing automated workflows, and integrating large language models to drive operational efficiency. Adept at finding simple solutions to complex problems.</em></p>
+<p><a class="btn-download" href="resume.pdf" target="_blank"><i class="bi bi-download"></i> Download PDF</a></p>
+<p><strong>Taha Ziad</strong> · Chicago, IL · (734) 660-5563 · <a href="mailto:taha.ziad.business@gmail.com">taha.ziad.business@gmail.com</a> · <a href="https://github.com/tahaz">github.com/tahaz</a></p>
+<p>Senior Data Scientist with 6+ years of experience building high-throughput data pipelines, large-scale classification systems, and automated ML observability frameworks. Completing a Master of Applied Data Science at the University of Michigan (December 2026), specializing in Python (Polars, Scikit-learn, LightGBM/XGBoost), SQL, and end-to-end machine learning systems across large tabular and time-series datasets.</p>
 <hr>
 <section id="work-experience" class="level2">
 <h2 class="anchored" data-anchor-id="work-experience">Work Experience</h2>
 <section id="interactive-brokers" class="level3">
 <h3 class="anchored" data-anchor-id="interactive-brokers">Interactive Brokers</h3>
-<p><strong>Senior Data Analyst</strong> | Chicago, IL | <em>May 2020 - Present</em></p>
+<p><strong>Senior Data Scientist</strong> | Chicago, IL | <em>May 2020 – Present</em></p>
 <ul>
-<li>Engineered high-performance, scalable data pipelines utilizing Polars to extract, process, and validate large-scale SQL tables, supporting machine learning model inputs and outputs.</li>
-<li>Architected a dynamic classification algorithm in R processing millions of records to systematically segment entities for executive-level reporting.</li>
-<li>Accelerated data quality testing for 45+ production models by leveraging statistical analysis to programmatically generate comprehensive unit tests and iterate on discrepancy reviews.</li>
-<li>Designed and deployed a large-scale data validation framework that reduced model review time from months to hours, rigorously tracking feature drift and reverse-engineering logic.</li>
-<li>Conducted comprehensive model validation and data lineage reviews, systematically testing for feature and data drift to ensure ongoing model reliability and accuracy.</li>
-<li>Audited complex systems to identify generation inconsistencies, mitigating system risks and maintaining the integrity of production-level ML architectures.</li>
+<li>Engineered high-throughput Python (Polars) and SQL data pipelines to extract, transform, and validate large-scale relational tables supplying inputs and outputs across 45+ production machine learning models.</li>
+<li>Designed and deployed an automated data quality testing (DQT) and statistical validation framework using Pandera and Population Stability Index (PSI) drift detection across Key Data Elements, reducing end-to-end model review cycles from months to hours.</li>
+<li>Architected a dynamic classification algorithm in R (<code>data.table</code>, <code>tidyverse</code>) processing millions of records to segment entities and automate weekly priority scoring for high-risk anomaly and anti-money laundering (AML) alerts.</li>
+<li>Migrated legacy Excel-based reporting workflows to an AWS cloud data warehouse and built automated executive and operational workrate dashboards (SQL, Python, R, Power BI, Tableau) spanning 45 projects and 8 teams.</li>
+<li>Programmatically generated statistical unit tests and end-to-end data lineage diagnostics across 45+ production ML architectures to detect feature drift, pipeline regressions, and data-generation discrepancies early.</li>
 </ul>
 </section>
-<section id="housing-information-technology-office" class="level3">
-<h3 class="anchored" data-anchor-id="housing-information-technology-office">Housing Information Technology Office</h3>
-<p><strong>Computer Consultant III</strong> | Ann Arbor, MI | <em>October 2015 - May 2019</em></p>
+<section id="university-of-michigan-housing-information-technology-office" class="level3">
+<h3 class="anchored" data-anchor-id="university-of-michigan-housing-information-technology-office">University of Michigan Housing Information Technology Office</h3>
+<p><strong>Computer Consultant III</strong> | Ann Arbor, MI | <em>October 2015 – May 2019</em></p>
 <ul>
-<li>Maintained and troubleshot servers governing access control systems for user facilities.</li>
-<li>Collaborated with backend network infrastructure teams to proactively diagnose and resolve connectivity and access system malfunctions, ensuring uninterrupted network operations.</li>
-<li>Trained and supervised a team of fifteen employees on the intricacies of server infrastructure over a three-year span.</li>
+<li>Maintained and troubleshot access-control servers alongside backend network infrastructure teams, and trained and supervised 15 student staff over three years.</li>
 </ul>
 <hr>
 </section>
 </section>
 <section id="machine-learning-projects" class="level2">
 <h2 class="anchored" data-anchor-id="machine-learning-projects">Machine Learning Projects</h2>
-<section id="quantitative-algorithm" class="level3">
-<h3 class="anchored" data-anchor-id="quantitative-algorithm">Quantitative Algorithm</h3>
+<section id="counter-strike-2-pro-replay-pipeline-strategy-clustering" class="level3">
+<h3 class="anchored" data-anchor-id="counter-strike-2-pro-replay-pipeline-strategy-clustering"><a href="cs-economy.html">Counter-Strike 2 Pro Replay Pipeline &amp; Strategy Clustering</a></h3>
 <ul>
-<li>Engineered and optimized a quantitative model utilizing reinforcement learning and robust parameter grid search techniques to achieve a 10% performance improvement.</li>
-<li>Implemented strict hyperparameter controls to successfully prevent model overfitting.</li>
+<li>Engineered a Polars data pipeline compressing 270 GB of raw CS2 <code>.dem</code> match replays into an optimized Parquet dataset spanning 580 professional matches.</li>
+<li>Trained K-Means and Agglomerative Hierarchical Clustering models to identify and evaluate side-specific team economy strategies across tournament play.</li>
 </ul>
 </section>
-<section id="predictive-placement-model" class="level3">
-<h3 class="anchored" data-anchor-id="predictive-placement-model">Predictive Placement Model</h3>
+<section id="real-time-match-outcome-predictor-deadlock-telemetry-umich-mads-capstone-in-progress" class="level3">
+<h3 class="anchored" data-anchor-id="real-time-match-outcome-predictor-deadlock-telemetry-umich-mads-capstone-in-progress">Real-Time Match Outcome Predictor (Deadlock Telemetry) — <em>UMich MADS Capstone (In Progress)</em></h3>
 <ul>
-<li>Developed an end-to-end machine learning pipeline utilizing Python and Jupyter Notebooks to predict competitive outcomes.</li>
-<li>Extracted complex datasets and engineered custom, domain-specific features to significantly improve the predictive accuracy of the final model.</li>
+<li>Building an end-to-end time-series classification pipeline in DuckDB, Polars, and Python, binning 180-second match telemetry snapshots across 1M+ matches and 14 time intervals.</li>
+<li>Benchmarking net-worth-ablated (<code>nw_free</code>) versus net-worth-differential (<code>nw_diff</code>) classifiers to isolate non-economic predictive signals.</li>
+</ul>
+</section>
+<section id="competitive-race-ranking-pipeline" class="level3">
+<h3 class="anchored" data-anchor-id="competitive-race-ranking-pipeline">Competitive Race-Ranking Pipeline</h3>
+<ul>
+<li>Developed a scikit-learn <code>HistGradientBoostingRegressor</code> ranking pipeline serialized with <code>cloudpickle</code>, engineering domain-specific age-and-distance interaction features to improve predictive placement accuracy.</li>
 </ul>
 <hr>
 </section>
 </section>
 <section id="education" class="level2">
 <h2 class="anchored" data-anchor-id="education">Education</h2>
-<p><strong>University of Michigan School of Information</strong>, Ann Arbor <em>Masters of Applied Data Science</em> | Current</p>
-<p><strong>University of Michigan School of Information</strong>, Ann Arbor <em>Bachelor of Science in Information</em> | May 2019</p>
+<p><strong>University of Michigan School of Information</strong>, Ann Arbor, MI<br>
+<em>Master of Applied Data Science</em> | Expected December 2026<br>
+<em>Bachelor of Science in Information</em> | May 2019</p>
 <hr>
 </section>
 <section id="skills-technologies" class="level2">
 <h2 class="anchored" data-anchor-id="skills-technologies">Skills &amp; Technologies</h2>
-<p><strong>Machine Learning &amp; AI:</strong> End-to-End ML Pipelines, Advanced Feature Engineering &amp; Selection, Model Selection &amp; Hyperparameter Optimization, Principal Component Analysis (PCA), K-Means Clustering, Reinforcement Learning, Generative AI, Large Language Models (LLMs), Stable Diffusion<br>
-<strong>Python Data &amp; ML Ecosystem:</strong> Scikit-learn, XGBoost, LightGBM, Polars, Pandas, NumPy, Cloudpickle, Joblib, Matplotlib, Seaborn, BeautifulSoup, Pandera, Awpy<br>
-<strong>Database Architecture &amp; Systems:</strong> Relational Database Design, Schema Architecture, Query Optimization, MySQL, AWS, Data Warehousing, Jira (JQL), API Integration (Reddit, Twitter, Spotify)<br>
-<strong>Languages &amp; Core Tools:</strong> Python, R, SQL, Bash/Batch Scripting, VBA, Excel, Tableau, Power BI<br>
-<strong>R Packages:</strong> tidyverse, data.table, ggplot2, lubridate, stringr, MASS, plotly</p>
+<ul>
+<li><strong>Languages:</strong> Python, SQL, R, Bash</li>
+<li><strong>Machine Learning &amp; Modeling:</strong> Scikit-learn, LightGBM, XGBoost, Feature Engineering, Time-Series Classification, Unsupervised Clustering (K-Means, Hierarchical), Hyperparameter Optimization, Statistical Drift Detection (PSI), Model Validation</li>
+<li><strong>Data Engineering &amp; Infrastructure:</strong> Polars, DuckDB, Pandas, NumPy, Pandera, Parquet, AWS, Data Warehousing, Relational Schema Design, Query Optimization, Git, Red Hat Linux</li>
+<li><strong>Analytics &amp; Visualization:</strong> <code>data.table</code>, <code>tidyverse</code>, <code>ggplot2</code>, Plotly, Matplotlib, Seaborn, Tableau, Power BI, Quarto</li>
+</ul>
 
 
 </section>
@@ -312,7 +338,8 @@ ul.task-list li input[type="checkbox"] {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -321,8 +348,69 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -336,6 +424,7 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -498,44 +587,54 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -633,6 +732,9 @@ ul.task-list li input[type="checkbox"] {
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 
