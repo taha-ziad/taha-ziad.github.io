@@ -2,31 +2,39 @@ project:
   type: website
 
 website:
-  title: "Welcome!"
+  title: "Taha Ziad"
   favicon: favicon.png
   navbar:
+    background: dark
     left:
       - href: index.qmd
         text: Home
       - href: resume.qmd
         text: Resume
-      - href: hearthstone-balance.ipynb
-        text: Hearthstone Balance
-      - href: csprosjoes.qmd
-        text: CS Bros vs Pros
-      - href: cs-economy.qmd
-        text: Finding Emergent Gameplay in CS
+      - text: Projects
+        menu:
+          - href: cs-economy.qmd
+            text: Emergent Gameplay in CS2
+          - href: csprosjoes.qmd
+            text: CS2 Bros vs Pros
       - href: photography.qmd
-        text: Film Photography
+        text: Photography
+    right:
+      - icon: github
+        href: https://github.com/tahaz
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:taha.ziad.business@gmail.com
+        aria-label: Email
 
 format:
   html:
-    theme: flatly
+    theme: darkly
     css: styles.css
     toc: true
     grid:
-      body-width: 1400px
-      margin-width: 300px
+      body-width: 960px
+      margin-width: 240px
     resources:
       - resume.pdf
       - cs-economy-report.pdf

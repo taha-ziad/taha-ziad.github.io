@@ -1,29 +1,46 @@
 ---
-title: "Taha Ziad"
+pagetitle: "Taha Ziad"
+toc: false
 ---
 
-:::: {.columns}
-
-::: {.column width="45%"}
-![](profile.jpg){width=50% style="border-radius: 50%; margin-bottom: 15px;"}
-
-[<i class="bi bi-file-pdf"></i> Resume](resume.pdf) &nbsp;|&nbsp; [<i class="bi bi-github"></i> GitHub](https://github.com/tahaz) &nbsp;|&nbsp; [<i class="bi bi-headphones"></i> SoundCloud](https://soundcloud.com/ztaha) <br> [<i class="bi bi-camera"></i> VSCO](https://vsco.co/tahaziad/gallery) &nbsp;|&nbsp; [<i class="bi bi-envelope"></i> Email](mailto:taha.ziad.business@gmail.com)
-
-<br>
-
-I like stats :)
-
-<iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2331639830&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/ztaha" title="taha" target="_blank" style="color: #cccccc; text-decoration: none;">taha</a> · <a href="https://soundcloud.com/ztaha/train-track" title="Train Track" target="_blank" style="color: #cccccc; text-decoration: none;">Train Track</a></div>
-:::
-
-::: {.column width="5%"}
-<!-- Visual spacer between columns -->
-:::
-
-::: {.column width="50%"}
-### Hearthstone Balance
-```{=html}
-<iframe src="hearthstone-balance.html" width="100%" height="800px" style="border: 1px solid #e0e0e0; border-radius: 8px;"></iframe>
-:::
-
-::::
+<div class="grid gap-4 align-items-start">
+<div class="g-col-12 g-col-md-4 profile-card">
+<img src="profile.jpg" alt="Taha Ziad" class="profile-avatar">
+<h1>Taha Ziad</h1>
+<div class="profile-subtitle">Senior Data Scientist &middot; Chicago, IL<br>M.S. Applied Data Science, UMich (Dec 2026)</div>
+<p>I like games, music, and stats</p>
+<div class="social-links">
+<a class="social-pill" href="resume.pdf"><i class="bi bi-file-earmark-pdf"></i> Resume</a>
+<a class="social-pill" href="https://github.com/tahaz"><i class="bi bi-github"></i> GitHub</a>
+<a class="social-pill" href="mailto:taha.ziad.business@gmail.com"><i class="bi bi-envelope"></i> Email</a>
+<a class="social-pill" href="https://vsco.co/tahaziad/gallery"><i class="bi bi-camera"></i> VSCO</a>
+<a class="social-pill" href="https://soundcloud.com/ztaha"><i class="bi bi-headphones"></i> SoundCloud</a>
+</div>
+<div class="audio-box">
+<iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2331639830&color=%2379c0ff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false"></iframe>
+</div>
+</div>
+<div class="g-col-12 g-col-md-8">
+<h2 style="margin-top: 0;">Featured Work</h2>
+<div class="project-card clickable">
+<h3><a class="stretched-link" href="cs-economy.html">Finding Emergent Gameplay in Counter-Strike 2</a></h3>
+<p>Compressed 270 GB of raw pro CS2 replay demos into an optimized Parquet dataset across 580 tournament matches using Polars, then applied K-Means and hierarchical clustering to uncover side-specific economy strategies.</p>
+<div class="tag-row"><span class="tech-tag">Polars</span><span class="tech-tag">Parquet</span><span class="tech-tag">Clustering</span><span class="tech-tag">Python</span></div>
+</div>
+<div class="project-card clickable">
+<h3><a class="stretched-link" href="csprosjoes.html">CS2 Bros vs. Pros: Team Coordination</a></h3>
+<p>Quantitative comparison of spatial positioning, utility usage, and mid-round coordination separating professional rosters from amateur matchmaking lobbies.</p>
+<div class="tag-row"><span class="tech-tag">Telemetry</span><span class="tech-tag">Statistical Analysis</span><span class="tech-tag">Python</span></div>
+</div>
+<div class="project-card">
+<h3>Real-Time Match Outcome Predictor (Deadlock)</h3>
+<p>UMich MADS capstone modeling live win probability across 1M+ matches by binning 180-second telemetry snapshots in DuckDB and Polars, isolating non-economic predictive signals via net-worth ablation.</p>
+<div class="tag-row"><span class="tech-tag wip">In Progress</span><span class="tech-tag">DuckDB</span><span class="tech-tag">Polars</span><span class="tech-tag">Time-Series ML</span></div>
+</div>
+<div class="project-card clickable">
+<h3><a class="stretched-link" href="photography.html">35mm Film Photography</a></h3>
+<p>A curated gallery of 35mm film scans shot around Chicago and Michigan.</p>
+<div class="tag-row"><span class="tech-tag">35mm Film</span><span class="tech-tag">Gallery</span></div>
+</div>
+</div>
+</div>

@@ -1,64 +1,63 @@
 ﻿---
-title: "Taha Ziad"
+title: "Resume"
 format:
   html:
     page-layout: article
     toc: true
 ---
 
-Chicago, IL | (734) 660-5563 | [taha.ziad.business@gmail.com](mailto:taha.ziad.business@gmail.com)
+<a class="btn-download" href="resume.pdf" target="_blank"><i class="bi bi-download"></i> Download PDF</a>
 
-*Senior Data Analyst with a proven track record of building scalable analytics solutions, automating data pipelines, and validating machine learning models. Expertise in leveraging modern data processing libraries like Polars and Python, developing automated workflows, and integrating large language models to drive operational efficiency. Adept at finding simple solutions to complex problems.*
+**Taha Ziad** · Chicago, IL · (734) 660-5563 · [taha.ziad.business@gmail.com](mailto:taha.ziad.business@gmail.com) · [github.com/tahaz](https://github.com/tahaz)
+
+Senior Data Scientist with 6+ years of experience building high-throughput data pipelines, large-scale classification systems, and automated ML observability frameworks. Completing a Master of Applied Data Science at the University of Michigan (December 2026), specializing in Python (Polars, Scikit-learn, LightGBM/XGBoost), SQL, and end-to-end machine learning systems across large tabular and time-series datasets.
 
 ---
 
 ## Work Experience
 
 ### Interactive Brokers
-**Senior Data Analyst** | Chicago, IL | *May 2020 - Present*
+**Senior Data Scientist** | Chicago, IL | *May 2020 – Present*
 
-- Engineered high-performance, scalable data pipelines utilizing Polars to extract, process, and validate large-scale SQL tables, supporting machine learning model inputs and outputs.
-- Architected a dynamic classification algorithm in R processing millions of records to systematically segment entities for executive-level reporting.
-- Accelerated data quality testing for 45+ production models by leveraging statistical analysis to programmatically generate comprehensive unit tests and iterate on discrepancy reviews.
-- Designed and deployed a large-scale data validation framework that reduced model review time from months to hours, rigorously tracking feature drift and reverse-engineering logic.
-- Conducted comprehensive model validation and data lineage reviews, systematically testing for feature and data drift to ensure ongoing model reliability and accuracy.
-- Audited complex systems to identify generation inconsistencies, mitigating system risks and maintaining the integrity of production-level ML architectures.
+- Engineered high-throughput Python (Polars) and SQL data pipelines to extract, transform, and validate large-scale relational tables supplying inputs and outputs across 45+ production machine learning models.
+- Designed and deployed an automated data quality testing (DQT) and statistical validation framework using Pandera and Population Stability Index (PSI) drift detection across Key Data Elements, reducing end-to-end model review cycles from months to hours.
+- Architected a dynamic classification algorithm in R (`data.table`, `tidyverse`) processing millions of records to segment entities and automate weekly priority scoring for high-risk anomaly and anti-money laundering (AML) alerts.
+- Migrated legacy Excel-based reporting workflows to an AWS cloud data warehouse and built automated executive and operational workrate dashboards (SQL, Python, R, Power BI, Tableau) spanning 45 projects and 8 teams.
+- Programmatically generated statistical unit tests and end-to-end data lineage diagnostics across 45+ production ML architectures to detect feature drift, pipeline regressions, and data-generation discrepancies early.
 
-### Housing Information Technology Office
-**Computer Consultant III** | Ann Arbor, MI | *October 2015 - May 2019*
+### University of Michigan Housing Information Technology Office
+**Computer Consultant III** | Ann Arbor, MI | *October 2015 – May 2019*
 
-- Maintained and troubleshot servers governing access control systems for user facilities.
-- Collaborated with backend network infrastructure teams to proactively diagnose and resolve connectivity and access system malfunctions, ensuring uninterrupted network operations.
-- Trained and supervised a team of fifteen employees on the intricacies of server infrastructure over a three-year span.
+- Maintained and troubleshot access-control servers alongside backend network infrastructure teams, and trained and supervised 15 student staff over three years.
 
 ---
 
 ## Machine Learning Projects
 
-### Quantitative Algorithm
-- Engineered and optimized a quantitative model utilizing reinforcement learning and robust parameter grid search techniques to achieve a 10% performance improvement.
-- Implemented strict hyperparameter controls to successfully prevent model overfitting.
+### [Counter-Strike 2 Pro Replay Pipeline & Strategy Clustering](cs-economy.html)
+- Engineered a Polars data pipeline compressing 270 GB of raw CS2 `.dem` match replays into an optimized Parquet dataset spanning 580 professional matches.
+- Trained K-Means and Agglomerative Hierarchical Clustering models to identify and evaluate side-specific team economy strategies across tournament play.
 
-### Predictive Placement Model
-- Developed an end-to-end machine learning pipeline utilizing Python and Jupyter Notebooks to predict competitive outcomes.
-- Extracted complex datasets and engineered custom, domain-specific features to significantly improve the predictive accuracy of the final model.
+### Real-Time Match Outcome Predictor (Deadlock Telemetry) — *UMich MADS Capstone (In Progress)*
+- Building an end-to-end time-series classification pipeline in DuckDB, Polars, and Python, binning 180-second match telemetry snapshots across 1M+ matches and 14 time intervals.
+- Benchmarking net-worth-ablated (`nw_free`) versus net-worth-differential (`nw_diff`) classifiers to isolate non-economic predictive signals.
+
+### Competitive Race-Ranking Pipeline
+- Developed a scikit-learn `HistGradientBoostingRegressor` ranking pipeline serialized with `cloudpickle`, engineering domain-specific age-and-distance interaction features to improve predictive placement accuracy.
 
 ---
 
 ## Education
 
-**University of Michigan School of Information**, Ann Arbor
-*Masters of Applied Data Science* | Current
-
-**University of Michigan School of Information**, Ann Arbor
+**University of Michigan School of Information**, Ann Arbor, MI  
+*Master of Applied Data Science* | Expected December 2026  
 *Bachelor of Science in Information* | May 2019
 
 ---
 
 ## Skills & Technologies
 
-**Machine Learning & AI:** End-to-End ML Pipelines, Advanced Feature Engineering & Selection, Model Selection & Hyperparameter Optimization, Principal Component Analysis (PCA), K-Means Clustering, Reinforcement Learning, Generative AI, Large Language Models (LLMs), Stable Diffusion  
-**Python Data & ML Ecosystem:** Scikit-learn, XGBoost, LightGBM, Polars, Pandas, NumPy, Cloudpickle, Joblib, Matplotlib, Seaborn, BeautifulSoup, Pandera, Awpy  
-**Database Architecture & Systems:** Relational Database Design, Schema Architecture, Query Optimization, MySQL, AWS, Data Warehousing, Jira (JQL), API Integration (Reddit, Twitter, Spotify)  
-**Languages & Core Tools:** Python, R, SQL, Bash/Batch Scripting, VBA, Excel, Tableau, Power BI  
-**R Packages:** tidyverse, data.table, ggplot2, lubridate, stringr, MASS, plotly
+- **Languages:** Python, SQL, R, Bash
+- **Machine Learning & Modeling:** Scikit-learn, LightGBM, XGBoost, Feature Engineering, Time-Series Classification, Unsupervised Clustering (K-Means, Hierarchical), Hyperparameter Optimization, Statistical Drift Detection (PSI), Model Validation
+- **Data Engineering & Infrastructure:** Polars, DuckDB, Pandas, NumPy, Pandera, Parquet, AWS, Data Warehousing, Relational Schema Design, Query Optimization, Git, Red Hat Linux
+- **Analytics & Visualization:** `data.table`, `tidyverse`, `ggplot2`, Plotly, Matplotlib, Seaborn, Tableau, Power BI, Quarto
